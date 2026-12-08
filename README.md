@@ -3,10 +3,12 @@
 [![Skill](https://img.shields.io/badge/skill-ios--touch-0e62d7)](SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+![iOS Touch hero](docs/ios-touch-hero.webp)
+
 **iOS-style touch animation, as an original, reusable skill.**
 
 Cheap motion eases from A to B on a fixed curve over a fixed time.
-iOS-style motion has mass: it accelerates, overshoots a little, and
+iOS-style motion has mass: it speeds up, overshoots a little, and
 settles. A user can grab it mid-flight, reverse it, and flick it, and
 it never jumps.
 
